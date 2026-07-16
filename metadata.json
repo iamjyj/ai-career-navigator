@@ -1,0 +1,6 @@
+{
+  "name": "AI 진로상담소 & 미래 직업 포토카드 생성기",
+  "description": "청소년 진로 박람회용 1:1 맞춤형 AI 진로상담 및 미래 직업 포토카드 생성 웹 앱",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
